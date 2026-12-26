@@ -1,0 +1,5 @@
+faster-whisper
+psutil
+python-dotenv
+google-genai
+openai
