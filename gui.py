@@ -82,7 +82,7 @@ class VoiceEncoderGUI:
         # CSVの保存先
         ctk.CTkLabel(
             container,
-            text="CSVの保存先",
+            text=".xlsxの保存先",
             font=ctk.CTkFont(size=14, weight="bold"),
             anchor="w",
         ).grid(row=2, column=0, columnspan=2, sticky="w", padx=20, pady=(14, 4))
@@ -332,7 +332,7 @@ class VoiceEncoderGUI:
             title="csvの保存先を選択",
             defaultextension=".csv",
             filetypes=[
-                ("csv", "*.csv"),
+                ("xlsx", "*.xlsx"),
                 ("すべてのファイル", "*.*"),
             ],
         )
