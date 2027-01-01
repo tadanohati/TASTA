@@ -42,7 +42,6 @@ jobs:
             --collect-all onnxruntime `
             --collect-all tokenizers `
             --collect-all av `
-            --collect-all customtkinter `
             --collect-data certifi `
             --hidden-import google.genai `
             --hidden-import openai `
