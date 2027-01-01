@@ -3,3 +3,4 @@ psutil
 python-dotenv
 google-genai
 openai
+customtkinter
