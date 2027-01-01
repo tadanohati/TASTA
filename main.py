@@ -53,5 +53,3 @@ def mainf(
 
     save(output_path, result_text)
     report("完了", 1.0)
-if __name__ == "__main__":
-    save()
