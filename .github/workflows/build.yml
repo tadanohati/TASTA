@@ -47,6 +47,7 @@ jobs:
             --hidden-import openai `
             --hidden-import dotenv `
             --hidden-import psutil `
+            --hidden-import openpyxl `
             gui.py
 
       - name: Verify executable exists

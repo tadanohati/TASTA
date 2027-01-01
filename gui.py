@@ -79,7 +79,7 @@ class VoiceEncoderGUI:
         )
         self.audio_btn.grid(row=1, column=1, sticky="e", padx=(0, 20))
 
-        # CSVの保存先
+        # xlsxの保存先
         ctk.CTkLabel(
             container,
             text=".xlsxの保存先",
@@ -329,8 +329,8 @@ class VoiceEncoderGUI:
 
     def select_output_file(self) -> None:
         file_path = filedialog.asksaveasfilename(
-            title="csvの保存先を選択",
-            defaultextension=".csv",
+            title="xlsxの保存先を選択",
+            defaultextension=".xlsx",
             filetypes=[
                 ("xlsx", "*.xlsx"),
                 ("すべてのファイル", "*.*"),
@@ -351,7 +351,7 @@ class VoiceEncoderGUI:
             self._set_message("エラー: 指定された音源ファイルが見つかりません。", is_error=True)
             return
         if not self._output_path:
-            self._set_message("エラー: CSVの保存先を選択してください。", is_error=True)
+            self._set_message("エラー: xlsxの保存先を選択してください。", is_error=True)
             return
 
         self._is_running = True

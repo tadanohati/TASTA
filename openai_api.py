@@ -20,23 +20,18 @@ def chatgpt(prompt: str, model: str, api_key: str | None = None) -> str:
                     以下の文字起こしテキストを分析し、タスク情報をCSV形式で出力してください。
 
                     ## CSVカラム
-                        - カラムのカラーは#a4c2f4に指定
 
                     id,task,assignee,start_date,end_date,progress,status
 
                     ## 各項目のルール
 
-                    - id：WBS用の一意な階層型ID（例：1.0、1.1、1.1.1）
-                        - idは太字にし中央寄りにしてください
-                        - 小数点のない数値の列のカラー#efefef
+                    - id：WBS用の一意な階層型ID（例：1、1.1、1.1.1）
                     - task：具体的な作業内容
-                        - 列のサイズを文字数あたりで調整してください
                     - assignee：担当者。不明な場合は空欄
                     - start_date：開始日。YYYY-MM-DD形式。不明な場合は空欄
                     - end_date：終了日。YYYY-MM-DD形式。不明な場合は空欄
                     - progress：進捗率。0～100の整数。不明な場合は0
                     - status：未着手、進行中、完了、保留のいずれか
-                        - 未着手は#ffd966 進行中は#b6d7a8 保留は#d5a6bd
 
                     ## 分析ルール
 
